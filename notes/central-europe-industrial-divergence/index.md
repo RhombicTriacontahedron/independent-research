@@ -22,7 +22,7 @@ The obvious way to settle such arguments is to pick the indicator that supports 
 
 **Divergence.** Each country’s industrial output was indexed to its December 2019 level and compared with Germany. The co-movement of Polish and German output growth was tracked with a rolling 24-month correlation, split into a pre-pandemic, a pandemic-synchronisation and a post-2022 window. A single-factor decomposition of the four output series gave the share of common variation.
 
-**Narrative tests.** For the industry narrative, the null was that the divergence is cyclical and will revert as energy prices normalise. It was tested with Chow tests for a shift in the growth relationship at three pre-specified dates: the financial crisis, the pandemic and the 2022 energy shock. For competitiveness, a margin proxy was built as the gap between output-price and wage-cost indices. For public finances, bond spreads and real yields were examined. For monetary policy, the policy rate was compared with a Taylor rule using inflation, an output measure and unemployment, with an assumed neutral real rate of 3.5 per cent.
+**Narrative tests.** For the industry narrative, the null was that the divergence is cyclical and will revert as energy prices normalise. It was tested with Chow tests for a shift in the growth relationship at three pre-specified dates: the financial crisis, the pandemic and the 2022 energy shock. For competitiveness, a margin proxy was built as the gap between output-price and wage-cost indices. For public finances, bond spreads and real yields were examined. For monetary policy, the policy rate was compared with a Taylor rule on the inflation gap and an output gap measured from unemployment, with an assumed neutral nominal rate of 3.5 per cent.
 
 **Checks.** Every result was reported with its sample length and its power limits, and each claim was classed as structural or cyclical only against an explicit multi-cycle standard. Where a figure came from outside the dataset, it was labelled as context and not used in a test.
 
@@ -68,15 +68,15 @@ Figure 3: Margin proxy, output-price index minus wage-cost index, four economie
 
 </div>
 
-### A policy rate close to its rule
+### A policy rate below Taylor’s rule
 
-For the Polish policy rate, the last full-data observation, December 2023, was 5.54 per cent against a Taylor-rule value of 5.41 per cent with the assumed neutral rate. The gap of 0.13 points means policy was essentially neutral by that standard. In the later data vintage the central bank cut by 175 basis points between May and December 2025 while its Hungarian peer held its rate throughout and the Czech bank cut a quarter point. Three different strategies followed similar inflation convergence. The rule explains little on its own: in the broader panel regression, output variation is almost entirely idiosyncratic, with an R-squared of about 0.03 on 853 observations. And the conclusion is conditional on the neutral rate, which was assumed, not estimated.
+For the Polish policy rate, the last full-data observation, December 2023, was 5.75 per cent. Taylor’s rule, with a neutral nominal rate of 3.5 per cent and a weight of 1.5 on the inflation gap, gives about 9 per cent: on current inflation, policy was more than three points loose. The actual rate fits the rule only with a weight of about 0.6, below the one-for-one response the Taylor principle requires. Inflation was falling fast at the time, so a rule on expected inflation would show a smaller gap. In the later data vintage the central bank cut by 175 basis points between May and December 2025 while its Hungarian peer held its rate throughout and the Czech bank cut a quarter point. Three different strategies followed similar inflation convergence. Separately, in the broader panel regression, industrial output variation is almost entirely idiosyncratic, with an R-squared of about 0.03 on 853 observations. And the conclusion is conditional on the neutral rate, which was assumed, not estimated.
 
 <div id="fig-taylor">
 
 ![](index_files/figure-commonmark/fig-taylor-output-1.png)
 
-Figure 4: Policy rate against a Taylor-rule band for a range of neutral rates (simulated data).
+Figure 4: Policy rate against two rules, with a weight of one half and Taylor’s 1.5 on the inflation gap, each a band for neutral rates of 3.0 to 4.0 (simulated data).
 
 </div>
 
@@ -85,7 +85,7 @@ Figure 4: Policy rate against a Taylor-rule band for a range of neutral rates (
 1.  **Level divergence and dynamic decoupling are different claims.** Output levels diverge sharply, while growth co-movement fades gradually. Arguing from the first to a “structural” label skips a step.
 2.  **Volume and margins can point in opposite directions.** The most polarising economy in the group is polarising because its volume and margin indicators disagree, so analysts disagree for good reason.
 3.  **A last observation is not a regime.** The latest correlation value is far below the window average. Reporting both keeps a tail event from being read as a permanent state.
-4.  **A rule check is only as good as its neutral rate.** Fixing the neutral rate makes the verdict a conditional statement. The right output is a band, not a point.
+4.  **Against Taylor’s rule, Polish policy in December 2023 was more than three points loose on current inflation.** The actual rate fits a rule only with a response to inflation below one for one. With the neutral rate assumed, the right output is a band, not a point.
 5.  **Say what cannot be tested.** Public finances could be discussed only through bond pricing, because no fiscal balance or debt series was in the dataset. The fiscal narrative was therefore left as plausible on both sides, with bond yields placing Poland between Czechia and Hungary.
 
 ## Scope and next steps
